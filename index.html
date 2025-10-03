@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Transportation – Park City Luxury Transport | SLC to Park City Shuttle</title>
+    <meta name="description" content="Premium luxury transportation from Salt Lake City to Park City. 24/7 airport transfers, professional drivers, licensed & insured. Book your elite transport today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1542362567-b07e54358753?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .sticky-nav {
+            backdrop-filter: blur(10px);
+            background-color: rgba(0,0,0,0.95);
+        }
+
+        .cta-button {
+            background-color: #E95440;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #D64431;
+            transform: scale(1.05);
+        }
+
+        .card-shadow {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(233,84,64,0.1) 0%, rgba(0,0,0,0.05) 100%);
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeInUp 0.8s ease-out;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Global Header -->
+    <header class="sticky-nav fixed top-0 left-0 right-0 z-50 shadow-lg">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-8">
+                    <div class="text-white font-bold text-xl">
+                        <i class="fas fa-car text-orange-500 mr-2"></i>
+                        Elite Transportation
+                    </div>
+                    <div class="hidden md:flex space-x-6">
+                        <a href="#home" class="text-white hover:text-orange-500 transition-colors">Home</a>
+                        <a href="#about" class="text-white hover:text-orange-500 transition-colors">About Us</a>
+                        <a href="#services" class="text-white hover:text-orange-500 transition-colors">Services</a>
+                        <a href="#rates" class="text-white hover:text-orange-500 transition-colors">Rates</a>
+                        <a href="#faq" class="text-white hover:text-orange-500 transition-colors">FAQ</a>
+                        <a href="#blog" class="text-white hover:text-orange-500 transition-colors">Blog</a>
+                        <a href="#contact" class="text-white hover:text-orange-500 transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="flex space-x-3">
+                    <a href="tel:+18015551234" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition-all">
+                        <i class="fas fa-phone mr-2"></i>Call Now
+                    </a>
+                    <a href="#book" class="cta-button text-white px-4 py-2 rounded-lg font-semibold">
+                        Book Now
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center relative">
+        <div class="container mx-auto px-4 text-center text-white animate-fade-in">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-shadow">
+                Luxury Transportation from Salt Lake City to Park City
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-shadow">
+                24/7 Premium Transfers • Licensed & Insured • Professional Drivers
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center mb-12">
+                <a href="#book" class="cta-button text-white px-8 py-4 rounded-lg text-lg font-semibold">
+                    Book Your Ride
+                </a>
+                <a href="tel:+18015551234" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-black transition-all">
+                    <i class="fas fa-phone mr-2"></i> (801) 555-1234
+                </a>
+            </div>
+
+            <!-- Quick Quote Form -->
+            <div class="bg-white/10 backdrop-blur-md rounded-xl p-6 max-w-2xl mx-auto">
+                <h3 class="text-xl font-semibold mb-4">Get Instant Quote</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <input type="text" placeholder="Pickup Location" class="px-4 py-3 rounded-lg bg-white/90 text-black placeholder-gray-600">
+                    <input type="text" placeholder="Drop-off Location" class="px-4 py-3 rounded-lg bg-white/90 text-black placeholder-gray-600">
+                    <input type="date" class="px-4 py-3 rounded-lg bg-white/90 text-black">
+                    <input type="time" class="px-4 py-3 rounded-lg bg-white/90 text-black">
+                </div>
+                <button class="cta-button text-white px-6 py-3 rounded-lg font-semibold mt-4 w-full md:w-auto">
+                    Get Quote
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Our Premium Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl p-8 card-shadow hover-lift transition-all text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-plane text-orange-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Airport Transfers</h3>
+                    <p class="text-gray-600">Seamless SLC to Park City transportation with flight tracking and meet & greet service.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 card-shadow hover-lift transition-all text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-clock text-orange-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Hourly Charter</h3>
+                    <p class="text-gray-600">Flexible hourly service for business meetings, shopping, or custom itineraries.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 card-shadow hover-lift transition-all text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-users text-orange-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Group Transportation</h3>
+                    <p class="text-gray-600">Premium SUVs and vans for corporate events, weddings, and group travel.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-8 card-shadow hover-lift transition-all text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-skiing text-orange-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Ski Shuttle Service</h3>
+                    <p class="text-gray-600">Specialized winter transport with ski/snowboard equipment handling.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Why Choose Elite Transportation?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-shield-alt text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Licensed & Insured</h3>
+                        <p class="text-gray-600">Fully licensed, insured, and PUC compliant for your peace of mind.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-car text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Premium Fleet</h3>
+                        <p class="text-gray-600">Late-model luxury SUVs maintained to the highest standards.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-mountain text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Local Expertise</h3>
+                        <p class="text-gray-600">Family-owned business with deep knowledge of Park City area.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-clock-24-hours text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">24/7 Availability</h3>
+                        <p class="text-gray-600">Round-the-clock service for early flights and late arrivals.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-credit-card text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Easy Payment Options</h3>
+                        <p class="text-gray-600">Accept all major credit cards and digital payment methods.</p>
+                    </div>
+                </div>
+
+                <div class="flex items-start space-x-4">
+                    <div class="w-12 h-12 bg-orange-500 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-plane-arrival text-white"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">Real-time Flight Tracking</h3>
+                        <p class="text-gray-600">We monitor your flight for on-time pickups, no extra charge for delays.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">What Our Customers Say</h2>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-16">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-orange-500 mb-2">500+</div>
+                    <div class="text-gray-600">Happy Customers</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-orange-500 mb-2">2+</div>
+                    <div class="text-gray-600">Years Experience</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-orange-500 mb-2">100%</div>
+                    <div class="text-gray-600">On-time Service</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-orange-500 mb-2">5.0</div>
+                    <div class="text-gray-600">Average Rating</div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white rounded-xl p-6 card-shadow">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Outstanding service from start to finish. Driver was professional, vehicle was pristine, and the ride was comfortable. Highly recommend!"</p>
+                    <div class="font-semibold">Sarah Johnson</div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 card-shadow">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Best transportation service in Park City! They tracked our delayed flight and were there when we arrived. Made our ski trip stress-free."</p>
+                    <div class="font-semibold">Michael Chen</div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 card-shadow">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 mb-4">"Luxury experience at reasonable prices. The SUV was spacious and comfortable for our family with ski equipment. Will definitely use again!"</p>
+                    <div class="font-semibold">Emily Rodriguez</div>
+                </div>
+            </div>
+
+            <!-- Google Reviews Widget Placeholder -->
+            <div class="bg-white rounded-xl p-8 card-shadow text-center">
+                <i class="fab fa-google text-4xl text-gray-400 mb-4"></i>
+                <p class="text-gray-600 mb-4">Google Reviews Integration</p>
+                <p class="text-sm text-gray-500">Connect your Google Business account to display live reviews</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Partners Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Trusted Partners</h2>
+            <div class="flex flex-wrap justify-center items-center gap-12">
+                <div class="bg-gray-100 rounded-lg p-6 flex items-center">
+                    <i class="fas fa-building text-3xl text-gray-600 mr-3"></i>
+                    <span class="font-semibold">Park City Hostel</span>
+                </div>
+                <div class="bg-gray-100 rounded-lg p-6 flex items-center">
+                    <i class="fas fa-handshake text-3xl text-gray-600 mr-3"></i>
+                    <span class="font-semibold">Park City Chamber of Commerce</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-20 bg-black">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold text-orange-500 mb-6">Ready to Experience Elite Transportation?</h2>
+            <p class="text-xl text-white mb-8">Book your luxury ride today and travel in comfort and style.</p>
+            <a href="#book" class="cta-button text-white px-8 py-4 rounded-lg text-lg font-semibold mb-6 inline-block">
+                Book Now
+            </a>
+            <div class="text-white">
+                <p class="text-lg mb-2">Available 24/7</p>
+                <a href="tel:+18015551234" class="text-2xl font-bold text-orange-500 hover:text-orange-400 transition-colors">
+                    (801) 555-1234
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="font-bold text-xl mb-4 text-orange-500">Elite Transportation</h3>
+                    <p class="text-gray-400 mb-4">Premium luxury transportation services in Park City and Salt Lake City area.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="text-gray-400 hover:text-orange-500 transition-colors">About Us</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-orange-500 transition-colors">Services</a></li>
+                        <li><a href="#rates" class="text-gray-400 hover:text-orange-500 transition-colors">Rates</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-orange-500 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-phone mr-2 text-orange-500"></i> (801) 555-1234</li>
+                        <li><i class="fas fa-envelope mr-2 text-orange-500"></i> info@elitetransportation.com</li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-orange-500"></i> Park City, UT</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-orange-500 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Elite Transportation. All rights reserved.</p>
+                <div class="mt-4 space-x-4">
+                    <a href="#" class="hover:text-orange-500 transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-orange-500 transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-orange-500 transition-colors">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const header = document.querySelector('header');
+
+            if (currentScroll > 100) {
+                header.classList.add('shadow-2xl');
+            } else {
+                header.classList.remove('shadow-2xl');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Mobile menu toggle (if needed)
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Form submission handling
+        document.querySelectorAll('form').forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your inquiry! We will contact you shortly.');
+                form.reset();
+            });
+        });
+    </script>
+</body>
+</html>
